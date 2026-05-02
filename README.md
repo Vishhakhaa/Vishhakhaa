@@ -1,5 +1,5 @@
 # 💫 About Me:
-FULL STACK DEVELOPER | MERN DEVELOPER<br>Software Developer at Aptara, building full-stack web apps with the MERN stack. ECE graduate from Delhi Technological University passionate about clean code, AI integrations, and solving problems.
+FULL STACK DEVELOPER | MERN DEVELOPER<br>Software Developer at Aptara, building full-stack web apps with the MERN stack. ECE graduate from Delhi Technological University, passionate about clean code, AI integrations, and solving complex problems. I specialize in creating high-performance, accessible, and user-friendly web applications using React.js, Node.js, Express.js, and MongoDB. I enjoy translating design concepts into seamless digital experiences while ensuring scalability, performance optimization. My experience includes API integrations, UI enhancements, debugging, and contributing across the full stack. With a strong foundation in data structures and algorithms, I focus on writing clean, maintainable code that delivers real business value. I thrive in collaborative environments where I can turn challenging requirements into practical solutions and continuously improve both product quality and my technical expertise.
 
 
 ## 🌐 Socials:
